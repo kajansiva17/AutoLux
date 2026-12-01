@@ -9,6 +9,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Configure GitHub Pages
+        id: pages
+        uses: actions/configure-pages@v5
       - uses: actions/setup-node@v4
         with: { node-version: 22, cache: npm }
       - run: npm ci
@@ -18,8 +21,14 @@ jobs:
       - name: Build for repository subpath
         run: npm run build
         env:
-          VITE_BASE_PATH: /${{ github.event.repository.name }}/
-      - uses: actions/configure-pages@v5
+          VITE_BASE_PATH: ${{ steps.pages.outputs.base_path }}/
+      - name: Install browser for production checks
+        run: npx playwright install --with-deps chrome
+      - name: Verify the built site
+        run: npm run test:e2e -- --workers=2
+        env:
+          VITE_BASE_PATH: ${{ steps.pages.outputs.base_path }}/
+          PLAYWRIGHT_BASE_URL: http://127.0.0.1:4173${{ steps.pages.outputs.base_path }}/
       - uses: actions/upload-pages-artifact@v3
         with: { path: dist }
   deploy:
