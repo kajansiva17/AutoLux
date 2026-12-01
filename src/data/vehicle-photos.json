@@ -1,0 +1,205 @@
+{
+  "bmw-m4": [
+    {
+      "file": "bmw-m4.jpg",
+      "title": "2021 BMW M4 Competition Automatic 3.0 Front",
+      "artist": "Vauxford",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2021_BMW_M4_Competition_Automatic_3.0_Front.jpg",
+      "view": "Exterior view"
+    },
+    {
+      "file": "bmw-m4-rear.jpg",
+      "title": "2021 BMW M4 Competition Automatic 3.0 Rear",
+      "artist": "Vauxford",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2021_BMW_M4_Competition_Automatic_3.0_Rear.jpg",
+      "view": "Rear view"
+    }
+  ],
+  "bmw-x5": [
+    {
+      "file": "bmw-x5.jpg",
+      "title": "BMW X5 xDrive50e M Sport (G05, 2023) (54537284146)",
+      "artist": "Charles from Port Chester, New York",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:BMW_X5_xDrive50e_M_Sport_(G05%2C_2023)_(54537284146).jpg",
+      "view": "Exterior view"
+    }
+  ],
+  "bmw-i4": [
+    {
+      "file": "bmw-i4.jpg",
+      "title": "BMW i4 eDrive40 M Sport (G26) front",
+      "artist": "Tokumeigakarinoaoshima",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:BMW_i4_eDrive40_M_Sport_(G26)_front.jpg",
+      "view": "Exterior view"
+    },
+    {
+      "file": "bmw-i4-rear.jpg",
+      "title": "BMW i4 eDrive40 M Sport (G26) rear",
+      "artist": "Tokumeigakarinoaoshima",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:BMW_i4_eDrive40_M_Sport_(G26)_rear.jpg",
+      "view": "Rear view"
+    }
+  ],
+  "mb-c": [
+    {
+      "file": "mb-c.jpg",
+      "title": "Mercedes-Benz C-Klasse (W206) C 300 e 4MATIC (2022) (52576969672)",
+      "artist": "Charles from Port Chester, New York",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_C-Klasse_(W206)_C_300_e_4MATIC_(2022)_(52576969672).jpg",
+      "view": "Exterior view"
+    }
+  ],
+  "mb-g": [
+    {
+      "file": "mb-g.jpg",
+      "title": "Mercedes-AMG G 63 W465 (54904411961)",
+      "artist": "Alexandre Prevot from Nancy, France",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_G_63_W465_(54904411961).jpg",
+      "view": "Exterior view"
+    }
+  ],
+  "mb-eqs": [
+    {
+      "file": "mb-eqs.jpg",
+      "title": "2023 Mercedes-Benz EQS 580 grey front three quarter",
+      "artist": "Trans-nyan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2023_Mercedes-Benz_EQS_580_grey_front_three_quarter.jpg",
+      "view": "Exterior view"
+    }
+  ],
+  "audi-rs7": [
+    {
+      "file": "audi-rs7.jpg",
+      "title": "Audi RS 7 Sportback (C8) – f 06082021",
+      "artist": "© M 93",
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Audi_RS_7_Sportback_(C8)_%E2%80%93_f_06082021.jpg",
+      "view": "Exterior view"
+    },
+    {
+      "file": "audi-rs7-rear.jpg",
+      "title": "Audi RS 7 Sportback (C8) – h 06082021",
+      "artist": "© M 93",
+      "license": "CC BY-SA 3.0 de",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Audi_RS_7_Sportback_(C8)_%E2%80%93_h_06082021.jpg",
+      "view": "Rear view"
+    }
+  ],
+  "audi-q7": [
+    {
+      "file": "audi-q7.jpg",
+      "title": "2024 Audi Q7 50 TDI quattro, front left, 05-18-2024",
+      "artist": "Ethan Llamas",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2024_Audi_Q7_50_TDI_quattro%2C_front_left%2C_05-18-2024.jpg",
+      "view": "Exterior view"
+    }
+  ],
+  "audi-etron": [
+    {
+      "file": "audi-etron.jpg",
+      "title": "Audi RS e-tron GT quattro (infobox)",
+      "artist": "Nimda01",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Audi_RS_e-tron_GT_quattro_(infobox).jpg",
+      "view": "Exterior view"
+    }
+  ],
+  "porsche-911": [
+    {
+      "file": "porsche-911.jpg",
+      "title": "Porsche 992 Crillon",
+      "artist": "Mathious Ier",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Porsche_992_Crillon.jpg",
+      "view": "Exterior view"
+    }
+  ],
+  "porsche-taycan": [
+    {
+      "file": "porsche-taycan.jpg",
+      "title": "2024 Porsche Taycan GTS IAA 2025 DSC 1988",
+      "artist": "Alexander-93",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2024_Porsche_Taycan_GTS_IAA_2025_DSC_1988.jpg",
+      "view": "Exterior view"
+    }
+  ],
+  "tesla-3": [
+    {
+      "file": "tesla-3.jpg",
+      "title": "Tesla Model 3 (Highland, facelift) (front three-quarter view) at Tesla Osaka Ibaraki",
+      "artist": "Aos.1905",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tesla_Model_3_(Highland%2C_facelift)_(front_three-quarter_view)_at_Tesla_Osaka_Ibaraki.jpg",
+      "view": "Exterior view"
+    }
+  ],
+  "tesla-y": [
+    {
+      "file": "tesla-y.jpg",
+      "title": "Tesla Model Y (Juniper, facelift) (front three-quarter view) at Tesla Osaka Ibaraki",
+      "artist": "Aos.1905",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tesla_Model_Y_(Juniper%2C_facelift)_(front_three-quarter_view)_at_Tesla_Osaka_Ibaraki.jpg",
+      "view": "Exterior view"
+    }
+  ],
+  "toyota-lc": [
+    {
+      "file": "toyota-lc.jpg",
+      "title": "Toyota LAND CRUISER ZX (3DA-FJA300W-GMUZY) front",
+      "artist": "Tokumeigakarinoaoshima",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Toyota_LAND_CRUISER_ZX_(3DA-FJA300W-GMUZY)_front.jpg",
+      "view": "Exterior view"
+    }
+  ],
+  "rr-sport": [
+    {
+      "file": "rr-sport.jpg",
+      "title": "Range Rover Sport SV Edition One L461 Carbon Bronze Matte (31)",
+      "artist": "Damian B Oh",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Range_Rover_Sport_SV_Edition_One_L461_Carbon_Bronze_Matte_(31).jpg",
+      "view": "Exterior view"
+    }
+  ],
+  "lexus-rx": [
+    {
+      "file": "lexus-rx.jpg",
+      "title": "2024 Lexus RX 500h F Sport Performance AWD in White Nova Glass Flake, front right, 06-23-2024",
+      "artist": "Ethan Llamas",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2024_Lexus_RX_500h_F_Sport_Performance_AWD_in_White_Nova_Glass_Flake%2C_front_right%2C_06-23-2024.jpg",
+      "view": "Exterior view"
+    }
+  ]
+}

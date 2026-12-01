@@ -1,0 +1,8 @@
+import { lazy, Suspense } from 'react';
+import { Route, Routes } from 'react-router-dom';
+import { Layout } from './components/Layout';
+import { BrandPage, BrandsPage, CataloguePage, ComparePage, ContactPage, ElectricPage, FavouritesPage, FinancePage, HomePage, InfoPage, NotFoundPage, OwnershipPage, SavedConfigurationsPage, TestDrivePage, VehicleDetailsPage } from './features/pages';
+
+const ConfiguratorPage = lazy(() => import('./features/configurator/ConfiguratorPage').then((module) => ({ default: module.ConfiguratorPage })));
+
+export function App(){return <Routes><Route element={<Layout/>}><Route index element={<HomePage/>}/><Route path="vehicles" element={<CataloguePage/>}/><Route path="vehicles/:slug" element={<VehicleDetailsPage/>}/><Route path="configure/:slug" element={<Suspense fallback={<div className="route-loader"><span/><p>Preparing the 3D studio…</p></div>}><ConfiguratorPage/></Suspense>}/><Route path="compare" element={<ComparePage/>}/><Route path="brands" element={<BrandsPage/>}/><Route path="brands/:slug" element={<BrandPage/>}/><Route path="electric" element={<ElectricPage/>}/><Route path="finance" element={<FinancePage/>}/><Route path="ownership-cost" element={<OwnershipPage/>}/><Route path="favourites" element={<FavouritesPage/>}/><Route path="saved-configurations" element={<SavedConfigurationsPage/>}/><Route path="test-drive" element={<TestDrivePage/>}/><Route path="about" element={<InfoPage type="about"/>}/><Route path="contact" element={<ContactPage/>}/><Route path="faq" element={<InfoPage type="faq"/>}/><Route path="privacy" element={<InfoPage type="privacy"/>}/><Route path="*" element={<NotFoundPage/>}/></Route></Routes>}
